@@ -66,7 +66,7 @@ jobs:
       # Installs cargo-llvm-cov and cargo-nextest. cargo-llvm-cov auto-installs the
       # `llvm-tools-preview` rustup component for the active toolchain in CI
       # (CI is detected via the `CI` env var, so no interactive prompt).
-      - uses: taiki-e/install-action@cfdb7ed4ccc7c7dce37759eae89dc5674b469b39  # v2.90.3
+      - uses: taiki-e/install-action@b5eb9569a29786d1a546d194cfecdb4cb75a3814  # v2.90.14
         with:
           tool: cargo-llvm-cov,cargo-nextest
       # cargo-llvm-cov nextest: run the workspace test suite under nextest (the same runner
